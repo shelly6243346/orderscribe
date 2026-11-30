@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy · OrderScribe</title>
+  <meta name="description" content="Privacy notes for the OrderScribe static demo. Data stays in your browser.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#0F4C4A"/>
+          <path d="M8 10h16M8 15.5h9" stroke="#F4EFE6" stroke-width="1.7" stroke-linecap="round"/>
+          <path d="M8.5 21.5l4 4L23.5 13" fill="none" stroke="#E7B15A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="wordmark">Order<span>Scribe</span></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a class="btn" href="app/index.html#inbox">Open the demo</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="legal">
+    <div class="wrap prose">
+      <p class="kicker">Placeholder</p>
+      <h1>Privacy</h1>
+      <p>This is a plain-language note for a static demo, not a policy for a launched product and not legal advice.</p>
+      <h2>What this site stores</h2>
+      <p>OrderScribe is a set of files. There is no OrderScribe server, account, or analytics script. Two things are saved in your browser’s localStorage if you use them:</p>
+      <ul>
+        <li><strong>Waitlist</strong> under the key <code>orderscribe.waitlist.v1</code>: the name, company, email, and role you type on the marketing page.</li>
+        <li><strong>Desk</strong> under the key <code>orderscribe.demo.v1</code>: sample catalog edits, pasted messages, approvals, and credit status inside the demo.</li>
+      </ul>
+      <h2>What leaves the device</h2>
+      <p>Using the pages as shipped, those entries are not uploaded. Opening a link to Y Combinator, GlobeNewswire, or Business Wire is a normal visit to that site, under their own policies.</p>
+      <h2>Sample people</h2>
+      <p>Northline Seafood &amp; Provisions and the restaurant accounts in the demo are fictional. They are not customer records.</p>
+      <h2>Removing it</h2>
+      <p>Use Reset demo data inside the app to restore the sample desk. Clear this site’s data in the browser to remove the waitlist as well. The two stores are separate.</p>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-links">
+      <a href="index.html">Home</a>
+      <a href="terms.html">Terms</a>
+      <a href="app/index.html#inbox">Demo</a>
+    </div>
+  </footer>
+</body>
+</html>

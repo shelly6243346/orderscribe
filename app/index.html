@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order desk · OrderScribe</title>
+  <meta name="description" content="OrderScribe demo: a built-in matcher turns sample restaurant orders into catalog lines a rep can approve. Runs in the browser. No account and no server.">
+  <meta name="theme-color" content="#0f4c4a">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="app">
+    <p class="boot">Loading the sample order desk…</p>
+  </div>
+  <p id="fatal" class="fatal" role="alert" hidden></p>
+  <noscript>
+    <p class="boot">OrderScribe needs JavaScript. The demo still stays on this device — nothing is sent to a server.</p>
+  </noscript>
+  <script src="js/data.js"></script>
+  <script src="js/parser.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OrderScribe — the order desk for independent food distributors</title>
+  <meta name="description" content="OrderScribe reads restaurant orders from texts, email, WeChat, voicemail, and handwritten notes, matches them to a catalog, and leaves a clean order for a rep to approve. This site is a browser demo with sample data.">
+  <meta name="theme-color" content="#0f4c4a">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="ribbon">Demo only. The matcher runs in your browser on sample data. No account, no server, no model call.</div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#0F4C4A"/>
+          <path d="M8 10h16M8 15.5h9" stroke="#F4EFE6" stroke-width="1.7" stroke-linecap="round"/>
+          <path d="M8.5 21.5l4 4L23.5 13" fill="none" stroke="#E7B15A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="wordmark">Order<span>Scribe</span></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#product">Product</a>
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn" href="app/index.html#inbox">Open the demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="kicker">Order desk for independent distributors</p>
+          <h1>Read the message. Match the catalog. Approve the order.</h1>
+          <p class="lede">Restaurants still order by text, email, WeChat, voicemail, and a photo of a handwritten note — often in shorthand, and sometimes not in English. OrderScribe turns that into catalog lines a sales rep can approve.</p>
+          <div class="hero-actions">
+            <a class="btn btn-clay" href="app/index.html#inbox">Open the demo</a>
+            <a class="btn btn-ghost" href="#waitlist">Join the waitlist</a>
+          </div>
+          <p class="fine">This demo does not call an AI service. A built-in matcher compares quantity, unit, and item with a sample catalog, a shorthand dictionary, and sample order history. Prices and accounts are fictional.</p>
+        </div>
+        <aside class="specimen" aria-label="Illustration of a sample message becoming order lines">
+          <p class="specimen-label">Illustration · not a live parse</p>
+          <div class="specimen-body">
+            <div class="ticket-top">
+              <span class="tag tag-sms">SMS</span>
+              <span>Harbor &amp; Rye · sample</span>
+            </div>
+            <pre class="ticket">15 lb AC
+8 lb salmon
+same as last Friday</pre>
+            <div class="parsed">
+              <article>
+                <div class="line-top"><strong>ALB-LON · Albacore tuna loin</strong><span class="tag tag-good">100%</span></div>
+                <span>15 lb · shorthand AC · sample price</span>
+              </article>
+              <article class="warn">
+                <div class="line-top"><strong>Salmon · needs a person</strong><span class="tag tag-warn">Choose</span></div>
+                <span>8 lb · several salmon items fit</span>
+              </article>
+              <article class="hist">
+                <div class="line-top"><strong>From Friday’s sample history</strong><span class="tag tag-gold">Repeat</span></div>
+                <span>Atlantic salmon fillet, halibut, oysters</span>
+              </article>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="problem">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">The desk</p>
+          <h2>The order arrives as a message, not a purchase order.</h2>
+          <p>Someone at the distributor still reads it and types it into the ERP, line by line, including the credit for whatever was short, damaged, or wrong yesterday.</p>
+        </div>
+        <div class="problem">
+          <article>
+            <span class="index">01</span>
+            <h3>Every channel at once</h3>
+            <p>A morning can mix SMS, email, WeChat, a voicemail, and a photo of a note. The wording is the customer’s, not the catalog’s.</p>
+          </article>
+          <article>
+            <span class="index">02</span>
+            <h3>Shorthand and history</h3>
+            <p>“AC” might mean albacore. “Same as last Friday” means an order that already exists. A bare “salmon” might mean four different items.</p>
+          </article>
+          <article>
+            <span class="index">03</span>
+            <h3>Exceptions, not just orders</h3>
+            <p>Shorts, damage, and wrong items come back through the same thread. Cutoff still matters, because the truck does not wait.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="record">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">From the public record</p>
+          <h2>Other companies are already funding this work.</h2>
+          <p>These are their words and their results, not OrderScribe’s. OrderScribe is an independent demo and is not affiliated with them.</p>
+        </div>
+        <div class="quotes">
+          <article class="quote">
+            <blockquote>“Restaurants send orders to food distributors by email, text, and WeChat. Someone at the distributor retypes them into the ERP.”</blockquote>
+            <p>Asakana, a Y Combinator Fall 2026 company, also says the US has more than 27,000 food distributors and their 100,000 sales reps and back-office staff, and that reps at one customer spend about 30% of their day on this.</p>
+            <footer><a href="https://www.ycombinator.com/companies/asakana">Y Combinator · Asakana</a></footer>
+          </article>
+          <article class="quote">
+            <blockquote>“One early customer reclaimed roughly 40 percent of daily working time across a team of eight sales representatives by automating order intake from texts and emails.”</blockquote>
+            <p>Anchr announced a $5.8 million seed round on March 10, 2026, backed by a16z Speedrun and other investors.</p>
+            <footer><a href="https://www.globenewswire.com/news-release/2026/03/10/3252874/0/en/anchr-raises-5-8m-to-bring-ai-native-automation-to-america-s-food-supply-chain.html">GlobeNewswire · March 10, 2026</a></footer>
+          </article>
+          <article class="quote">
+            <p>Pepper raised $50 million in Series C funding led by Lead Edge Capital. The company serves more than 500 distributors and said the round will expand its Order Agent module, along with the rest of its platform.</p>
+            <footer><a href="https://www.businesswire.com/news/home/20260220742173/en/Pepper-Secures-%2450-Million-Series-C-to-Expand-End-to-End-Technology-Platform-for-Independent-Food-Distributors">Business Wire · Pepper Series C</a></footer>
+          </article>
+        </div>
+        <p class="disclaimer">Figures above are quoted from those pages. This demo does not claim those outcomes.</p>
+      </div>
+    </section>
+
+    <section id="product">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Product</p>
+          <h2>A desk a rep can finish in one pass.</h2>
+          <p>The demo includes the whole path, on sample data, with anything unclear left for a person.</p>
+        </div>
+        <div class="features">
+          <article class="feature">
+            <span class="index">01</span>
+            <h3>One inbox</h3>
+            <p>SMS, email, WeChat, voicemail transcripts, and handwritten-note text sit together, each with a channel badge. You can paste a new message and watch it parse.</p>
+          </article>
+          <article class="feature">
+            <span class="index">02</span>
+            <h3>Catalog match</h3>
+            <p>Each line is quantity, unit, and item, scored against sample SKUs. Shorthand such as AC maps to albacore tuna loin. You can add aliases of your own.</p>
+          </article>
+          <article class="feature">
+            <span class="index">03</span>
+            <h3>Repeat phrases</h3>
+            <p>“Same as last Friday”, “same as last week”, and “老样子” pull that customer’s sample history instead of guessing a new order.</p>
+          </article>
+          <article class="feature">
+            <span class="index">04</span>
+            <h3>Ambiguity flags</h3>
+            <p>If several salmon items fit, the line stays open until someone chooses. Confidence is shown as a percent, not hidden behind a single guess.</p>
+          </article>
+          <article class="feature">
+            <span class="index">05</span>
+            <h3>Credits and returns</h3>
+            <p>Short, damaged, and wrong-item requests land in their own queue, with a sample extended price.</p>
+          </article>
+          <article class="feature">
+            <span class="index">06</span>
+            <h3>Cutoff and CSV</h3>
+            <p>A sample 2:00 PM cutoff badges late messages. Approved orders export to a CSV a real ERP integration would replace.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">How it works</p>
+          <h2>Three steps, all on this device.</h2>
+        </div>
+        <div class="steps">
+          <article class="step">
+            <b>1</b>
+            <h3>Gather</h3>
+            <p>Sample messages are already in the inbox. Paste another in English, Spanish, or Chinese. Nothing is uploaded.</p>
+          </article>
+          <article class="step">
+            <b>2</b>
+            <h3>Match</h3>
+            <p>The matcher reads each line, checks shorthand and history, and flags anything that does not resolve to one SKU.</p>
+          </article>
+          <article class="step">
+            <b>3</b>
+            <h3>Approve</h3>
+            <p>Edit a quantity or pick the right salmon, then approve. Download the CSV from Approved orders.</p>
+          </article>
+        </div>
+        <p style="margin-top:22px"><a class="btn" href="app/index.html#inbox">Try it on the sample inbox</a></p>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Pricing</p>
+          <h2>Hypothetical prices, not an offer.</h2>
+          <p>Numbers below are a sketch of how a product like this might be packaged. They are not a quote, a contract, or a live checkout.</p>
+        </div>
+        <div class="price-note">Hypothetical pricing for discussion only. The demo itself is free and includes the full sample workflow.</div>
+        <div class="prices">
+          <article class="price">
+            <span class="hyp">Hypothetical</span>
+            <h3>Starter</h3>
+            <p class="amount">$149 <small>/ location / month</small></p>
+            <ul>
+              <li>3 seats</li>
+              <li>Shared inbox</li>
+              <li>Catalog matcher and shorthand</li>
+              <li>CSV export</li>
+            </ul>
+          </article>
+          <article class="price featured">
+            <span class="hyp">Hypothetical</span>
+            <h3>Desk</h3>
+            <p class="amount">$399 <small>/ location / month</small></p>
+            <ul>
+              <li>15 seats</li>
+              <li>Order history and repeat phrases</li>
+              <li>Credits and returns</li>
+              <li>Cutoff reminders</li>
+            </ul>
+          </article>
+          <article class="price">
+            <span class="hyp">Hypothetical</span>
+            <h3>House</h3>
+            <p class="amount">Let’s talk</p>
+            <ul>
+              <li>Several branches</li>
+              <li>The Desk workflow</li>
+              <li>ERP connectors, which this demo does not include</li>
+              <li>Live SMS, email, and WeChat ingestion, also not in this demo</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">FAQ</p>
+          <h2>Straight answers about this demo.</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Does the demo call an AI model?</summary>
+            <p>No. Matching is a deterministic parser in JavaScript: quantity, unit, and a scored comparison against the sample catalog, aliases, and order history. The same message always produces the same lines.</p>
+          </details>
+          <details>
+            <summary>Where does the data go?</summary>
+            <p>It stays in this browser. The waitlist and the desk both use localStorage. There is no account and no backend. Clearing site data, or using Reset demo data inside the app, removes it.</p>
+          </details>
+          <details>
+            <summary>Why is “salmon” flagged?</summary>
+            <p>The sample catalog has Atlantic, sockeye, king, and smoked salmon. A bare “salmon” fits more than one, so the line waits for a person. “King salmon fillet” resolves on its own.</p>
+          </details>
+          <details>
+            <summary>Can it read Chinese and Spanish?</summary>
+            <p>The sample dictionary includes aliases and a few phrases in English, Spanish, and Chinese, matched to English catalog names. It is not a general translator, and it does not read photos or audio — the WeChat, voicemail, and handwritten samples are already text.</p>
+          </details>
+          <details>
+            <summary>Are the company and the prices real?</summary>
+            <p>No. Northline Seafood &amp; Provisions and every restaurant account are fictional. Catalog prices are sample prices. The tiers on this page are hypothetical.</p>
+          </details>
+          <details>
+            <summary>Will it connect to my ERP?</summary>
+            <p>Not in this demo. Approved orders export to CSV. A production version would post those lines into the distributor’s ERP after the same human check.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="waitlist">
+      <div class="wrap waitlist">
+        <div>
+          <p class="kicker">Waitlist</p>
+          <h2>Tell us if you run an order desk.</h2>
+          <p>Leave a name and a work email. The entry is saved in this browser only, so you can see that the form works. It is not sent anywhere.</p>
+        </div>
+        <div>
+          <div id="waitlist-success" class="success" hidden role="status"></div>
+          <form id="waitlist-form">
+            <div class="field">
+              <label for="wl-name">Name</label>
+              <input id="wl-name" name="name" autocomplete="name" required maxlength="80">
+            </div>
+            <div class="field">
+              <label for="wl-company">Company</label>
+              <input id="wl-company" name="company" autocomplete="organization" required maxlength="80">
+            </div>
+            <div class="field">
+              <label for="wl-email">Work email</label>
+              <input id="wl-email" name="email" type="email" autocomplete="email" required maxlength="120">
+            </div>
+            <div class="field">
+              <label for="wl-role">Role</label>
+              <select id="wl-role" name="role" required>
+                <option value="">Choose one</option>
+                <option>Owner</option>
+                <option>Sales rep</option>
+                <option>Order desk</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field wide">
+              <button class="btn" type="submit">Save on this browser</button>
+            </div>
+          </form>
+          <div class="saved" id="waitlist-saved" hidden>
+            <h3>Saved on this browser</h3>
+            <ul id="waitlist-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="brand" href="index.html">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <rect width="32" height="32" rx="8" fill="#0F4C4A"/>
+            <path d="M8 10h16M8 15.5h9" stroke="#F4EFE6" stroke-width="1.7" stroke-linecap="round"/>
+            <path d="M8.5 21.5l4 4L23.5 13" fill="none" stroke="#E7B15A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="wordmark">Order<span>Scribe</span></span>
+        </a>
+        <p class="fine">Sample data only. Hypothetical pricing. Not affiliated with Asakana, Anchr, Pepper, Y Combinator, a16z, or Lead Edge Capital.</p>
+      </div>
+      <div class="footer-links">
+        <a href="app/index.html#inbox">Demo</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </div>
+    </div>
+  </footer>
+  <script src="js/waitlist.js"></script>
+</body>
+</html>
